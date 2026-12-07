@@ -6,9 +6,9 @@
 
 ## 📂 Projects
 
-- 🏭 [STS304 M형 결함 저감](https://github.com/limjun3993-source/sts304-defect-analysis) — 냉연 코일 결함 원인 분석 및 불량 예측 프로젝트
-- 🏭 [후판 SCALE 불량 분석](https://github.com/limjun3993-source/plate-scale-defect-analysis) — 후판 SCALE 불량 판별조건 도출 프로젝트
-- 🏭 [예지보전 대시보드](https://github.com/limjun3993-source/predictive-maintenance) — 설비 센서 이상 탐지 대시보드 프로젝트
-- ⌚ [스마트워치 SOP 이탈 탐지](https://github.com/limjun3993-source/smartwatch-sop-deviation-detection) — 손목 센서 기반 작업 순서 이탈 탐지 프로젝트
-- 🚚 [대전 물류거점 입지 최적화](https://github.com/limjun3993-source/daejeon-logistics-hub-optimization) — 트램 공사 시나리오 기반 물류거점 입지 최적화 프로젝트
-- 🚚 [이상기후 배송지연 위험도 예측](https://github.com/limjun3993-source/daejeon-delivery-delay-risk) — 기상·교통 데이터 기반 배송지연 위험도 예측 프로젝트
+- 🏭 [STS304 M형 결함 저감](https://github.com/LIm-JunSeok/sts304-defect-analysis) — 냉연 코일 결함 원인 분석 및 불량 예측 프로젝트
+- 🏭 [후판 SCALE 불량 분석](https://github.com/LIm-JunSeok/plate-scale-defect-analysis) — 후판 SCALE 불량 판별조건 도출 프로젝트
+- 🏭 [예지보전 대시보드](https://github.com/LIm-JunSeok/predictive-maintenance) — 설비 센서 이상 탐지 대시보드 프로젝트
+- ⌚ [스마트워치 SOP 이탈 탐지](https://github.com/LIm-JunSeok/smartwatch-sop-deviation-detection) — 손목 센서 기반 작업 순서 이탈 탐지 프로젝트
+- 🚚 [대전 물류거점 입지 최적화](https://github.com/LIm-JunSeok/daejeon-logistics-hub-optimization) — 트램 공사 시나리오 기반 물류거점 입지 최적화 프로젝트
+- 🚚 [이상기후 배송지연 위험도 예측](https://github.com/LIm-JunSeok/daejeon-delivery-delay-risk) — 기상·교통 데이터 기반 배송지연 위험도 예측 프로젝트
