@@ -7,7 +7,7 @@
 ## 📂 Projects
 
 - 🏭 [STS304 M형 결함 저감](https://github.com/Lim-JunSeok/sts304-defect-analysis) — 냉연 코일 결함 원인 분석·불량 예측 및 Streamlit 대시보드 구현
-- 🏭 [후판 SCALE 불량 분석](https://github.com/Lim-JunSeok/plate-scale-defect-analysis) — 후판 SCALE 불량 판별조건 도출 프로젝트
+- 👕 [저비용 센서 폐의류 자동 선별 (SILSOK)](https://github.com/Lim-JunSeok/silsok-textile-sorting) — 분광·현미경·정전용량 센서 Late Fusion 기반 소재 분류, 모델링 담당
 - 🏭 [예지보전 대시보드](https://github.com/Lim-JunSeok/predictive-maintenance) — 설비 센서 이상 탐지 및 Next.js 대시보드 구현
 - ⌚ [스마트워치 SOP 이탈 탐지](https://github.com/Lim-JunSeok/smartwatch-sop-deviation-detection) — 손목 센서 기반 작업 순서 이탈 탐지 및 Streamlit 대시보드·웹앱 구현
 - 🚚 [대전 물류거점 입지 최적화](https://github.com/Lim-JunSeok/daejeon-logistics-hub-optimization) — 트램 공사 시나리오 기반 물류거점 입지 최적화 프로젝트
